@@ -16,7 +16,7 @@ Building useful applications and exploring how data can make them smarter.
 
 ## About
 
-I'm pursuing a **BSc in Information Technology** and enjoy turning ideas into practical digital experiences. My interests span cross-platform app development, data analysis, and artificial intelligence.
+I'm a **BSc in Information Technology graduate** and am currently pursuing a **Master's degree**. I enjoy turning ideas into practical digital experiences. My interests span cross-platform app development, data analysis, and artificial intelligence.
 
 - Developing mobile applications with **Flutter and Dart**
 - Exploring **Python, data analytics, and AI/ML**
