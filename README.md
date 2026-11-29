@@ -1,65 +1,81 @@
-# <div align="center">🌟 Hey there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/></div>
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00F7F7&center=true&width=600&lines=🚀+Flutter+Developer;🤖+AI/ML+Developer;🎨+UI+Designer;✍️+Tech+Content+Creator;💻+Passionate+Coder;🔍+Tech+Enthusiast" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7F7&center=true&vCenter=true&width=700&lines=Flutter+Developer;AI%2FML+Enthusiast;UI%2FDigital+Designer;Tech+Content+Creator" alt="Typing introduction" />
+
+# Hi, I'm Neel Patel 👋
+
+**Flutter Developer • AI/ML Enthusiast • UI Designer**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Neel_Patel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neelwork/)
+[![Instagram](https://img.shields.io/badge/Instagram-code__with__neel-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/code_with_neel/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Now-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/patelneel9080)
+
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-<img align="right" alt="Coding" width="160" height="160" src="https://github.com/user-attachments/assets/f99ebd44-1662-4f3a-9439-26b456e69822"/>
-
-Hello! I'm **Neel Patel**, a creative and driven Flutter Developer, currently pursuing my **BSc.IT** degree. I'm passionate about crafting seamless digital experiences and continually exploring the latest tech innovations.
-
-- 🌱 Currently sharpening my skills in **Flutter** & **Dart**
-- 🚀 Enthusiastic about building high-performance, cross-platform mobile apps
-- 💡 Always exploring AI/ML and integrating smart solutions into mobile apps
-- 🎨 Love designing intuitive UIs and engaging digital experiences
-- 📚 Tech content creator focused on simplifying complex topics
+- 🎓 Pursuing a **BSc in Information Technology**
+- 📱 Building polished, accessible and cross-platform apps with **Flutter**
+- 🤖 Exploring **Artificial Intelligence** and **Machine Learning**
+- 🎨 Passionate about modern UI/UX and engaging digital experiences
+- ✍️ Creating tech content that makes difficult concepts easier to understand
+- 🌱 Continuously learning **Dart, Flutter, Firebase and modern app architecture**
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Technologies
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=dart,flutter,firebase,photoshop,figma,vscode,androidstudio,git,github&theme=dark" />
+
+![Dart](https://skillicons.dev/icons?i=dart)
+![Flutter](https://skillicons.dev/icons?i=flutter)
+![Firebase](https://skillicons.dev/icons?i=firebase)
+![Android Studio](https://skillicons.dev/icons?i=androidstudio)
+![Figma](https://skillicons.dev/icons?i=figma)
+![Photoshop](https://skillicons.dev/icons?i=photoshop)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=patelneel9080&theme=dark" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=patelneel9080&layout=compact&theme=dark" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=patelneel9080&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patelneel9080&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=patelneel9080&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
 
-## 🏆 Achievements & Contributions
+## 🏆 Achievements
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=patelneel9080&theme=darkhub&no-frame=true&row=1" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=patelneel9080&theme=onestar&no-frame=true&row=1&margin-w=15" alt="GitHub Trophies" />
 </div>
 
 ---
 
-## 🤝 Connect with Me
+## 🤝 Let's Connect
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/neelwork/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://www.instagram.com/code_with_neel/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
-  </a>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neelwork/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/code_with_neel/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/patelneel9080)
+
 </div>
 
 ---
 
-## 💰 Support My Work
+## ☕ Support My Work
 
 <div align="center">
   <a href="https://www.buymeacoffee.com/patelneel9x">
@@ -67,10 +83,9 @@ Hello! I'm **Neel Patel**, a creative and driven Flutter Developer, currently pu
   </a>
 </div>
 
----
-
 <div align="center">
 
-_✨ Readme crafted with passion by **Neel Patel** ✨_
+### Thanks for visiting! ⭐  
+**Feel free to explore my repositories and connect with me.**
 
 </div>
