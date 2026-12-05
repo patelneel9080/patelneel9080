@@ -8,7 +8,7 @@ Building useful applications and exploring how data can make them smarter.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat-square&logo=google-chrome&logoColor=white)](https://patelneel9080.github.io/My_Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neelwork/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/code_with_neel/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ft.neelpatel/)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/patelneel9080)
 
 </div>
