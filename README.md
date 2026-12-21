@@ -38,10 +38,10 @@ I'm **Neel Patel**, an Information Technology graduate pursuing a Master's degre
 
 <table>
   <tr>
-    <td width="32%" valign="middle">
+    <td width="45%" valign="middle">
       <img src="./assets/datapilot-cover.svg" width="100%" alt="DataPilot AI data dashboard"/>
     </td>
-    <td width="68%" valign="middle">
+    <td width="55%" valign="middle">
       <h3><a href="https://github.com/patelneel9080/DataPilot-AI">DataPilot AI ↗</a></h3>
       <p>Explore datasets, check data quality, compare ML models, and export reports in one app.</p>
       <sub>Python · Streamlit · Pandas · scikit-learn</sub><br/><br/>
@@ -49,10 +49,10 @@ I'm **Neel Patel**, an Information Technology graduate pursuing a Master's degre
     </td>
   </tr>
   <tr>
-    <td width="32%" valign="middle">
+    <td width="45%" valign="middle">
       <img src="./assets/vision-cover.svg" width="100%" alt="CIFAR-10 computer vision artwork"/>
     </td>
-    <td width="68%" valign="middle">
+    <td width="55%" valign="middle">
       <h3><a href="https://github.com/patelneel9080/Image-Classification">CIFAR-10 Vision Lab ↗</a></h3>
       <p>Experiment with deep-learning image classification and try inference in a web demo.</p>
       <sub>Python · TensorFlow / Keras · Computer vision</sub><br/><br/>
@@ -60,10 +60,10 @@ I'm **Neel Patel**, an Information Technology graduate pursuing a Master's degre
     </td>
   </tr>
   <tr>
-    <td width="32%" valign="middle">
+    <td width="45%" valign="middle">
       <img src="./assets/powerbi-cover.svg" width="100%" alt="Power BI sales dashboard artwork"/>
     </td>
-    <td width="68%" valign="middle">
+    <td width="55%" valign="middle">
       <h3><a href="https://github.com/patelneel9080/PowerBi-Final-Project">Sales &amp; Customer Analytics ↗</a></h3>
       <p>An interactive dashboard exploring sales, customers, regions, and business segments.</p>
       <sub>Power BI · Data analytics · Visualization</sub>
