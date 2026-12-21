@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="210" viewBox="0 0 720 210" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="10" x2="700" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101A31"/>
+      <stop offset="1" stop-color="#1D1740"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#65E6C1"/>
+      <stop offset="1" stop-color="#A98BFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="210" rx="18" fill="url(#bg)"/>
+  <path d="M0 164C132 138 201 199 345 166C477 136 586 156 720 120V210H0V164Z" fill="#65E6C1" fill-opacity=".06"/>
+  <text x="30" y="42" fill="#65E6C1" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">DATA SCIENCE / WORKSPACE</text>
+  <text x="30" y="78" fill="#F4F7FF" font-family="Arial,sans-serif" font-size="25" font-weight="700">DataPilot AI</text>
+  <text x="30" y="101" fill="#AEBBD2" font-family="Arial,sans-serif" font-size="13">Turn raw data into a clearer next step.</text>
+  <rect x="30" y="125" width="112" height="48" rx="9" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".09"/>
+  <text x="43" y="145" fill="#8C9BB6" font-family="Arial,sans-serif" font-size="10">DATA QUALITY</text>
+  <path d="M44 158H123" stroke="#65E6C1" stroke-width="4" stroke-linecap="round"/>
+  <rect x="152" y="125" width="112" height="48" rx="9" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".09"/>
+  <text x="165" y="145" fill="#8C9BB6" font-family="Arial,sans-serif" font-size="10">MODEL LAB</text>
+  <circle cx="174" cy="159" r="4" fill="#A98BFA"/>
+  <circle cx="188" cy="159" r="4" fill="#65E6C1"/>
+  <circle cx="202" cy="159" r="4" fill="#F0CF82"/>
+  <rect x="286" y="28" width="405" height="154" rx="14" fill="#080D19" fill-opacity=".58" stroke="#AEBBD2" stroke-opacity=".14"/>
+  <text x="308" y="53" fill="#AEBBD2" font-family="Arial,sans-serif" font-size="11" font-weight="600">OVERVIEW</text>
+  <path d="M310 154H667M310 124H667M310 94H667" stroke="#AEBBD2" stroke-opacity=".12"/>
+  <rect x="335" y="120" width="36" height="34" rx="5" fill="#65E6C1" fill-opacity=".75"/>
+  <rect x="391" y="98" width="36" height="56" rx="5" fill="url(#bar)"/>
+  <rect x="447" y="111" width="36" height="43" rx="5" fill="#A98BFA" fill-opacity=".85"/>
+  <rect x="503" y="78" width="36" height="76" rx="5" fill="url(#bar)"/>
+  <rect x="559" y="91" width="36" height="63" rx="5" fill="#65E6C1" fill-opacity=".72"/>
+  <path d="M617 134L638 114L654 120L674 87" stroke="#F0CF82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="674" cy="87" r="4" fill="#F0CF82"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="210" viewBox="0 0 720 210" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="720" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10152D"/>
+      <stop offset="1" stop-color="#202044"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6DD8C5"/>
+      <stop offset="1" stop-color="#6C71D8"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="210" rx="18" fill="url(#bg)"/>
+  <text x="30" y="42" fill="#A98BFA" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">COMPUTER VISION / LAB</text>
+  <text x="30" y="78" fill="#F4F7FF" font-family="Arial,sans-serif" font-size="25" font-weight="700">Teaching machines to see</text>
+  <text x="30" y="102" fill="#AEBBD2" font-family="Arial,sans-serif" font-size="13">Image classification · visual inference</text>
+  <g transform="translate(30 123)">
+    <rect width="42" height="42" rx="7" fill="#34365F"/>
+    <path d="M6 31L17 16L26 27L34 11L40 31H6Z" fill="#65E6C1" fill-opacity=".88"/>
+    <circle cx="13" cy="11" r="4" fill="#F0CF82"/>
+    <rect x="50" width="42" height="42" rx="7" fill="#292F56"/>
+    <circle cx="71" cy="21" r="12" fill="#A98BFA" fill-opacity=".86"/>
+    <circle cx="67" cy="18" r="2" fill="#F6F7FB"/>
+    <circle cx="75" cy="18" r="2" fill="#F6F7FB"/>
+    <path d="M66 25Q71 29 76 25" stroke="#F6F7FB" stroke-width="2" stroke-linecap="round"/>
+    <rect x="100" width="42" height="42" rx="7" fill="#25364F"/>
+    <path d="M108 32V10H124V32M108 18H124M116 10V32" stroke="#65E6C1" stroke-width="2"/>
+    <rect x="150" width="42" height="42" rx="7" fill="#3C3158"/>
+    <path d="M158 30L170 10L184 30H158Z" fill="#F0CF82" fill-opacity=".9"/>
+    <rect x="200" width="42" height="42" rx="7" fill="#273553"/>
+    <path d="M207 14H235M207 21H235M207 28H235" stroke="#A98BFA" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <rect x="329" y="27" width="362" height="156" rx="14" fill="#080D19" fill-opacity=".62" stroke="#AEBBD2" stroke-opacity=".16"/>
+  <rect x="347" y="45" width="326" height="120" rx="9" fill="#141D35"/>
+  <path d="M359 56H661M359 154H661" stroke="#AEBBD2" stroke-opacity=".12"/>
+  <rect x="393" y="69" width="190" height="73" rx="5" stroke="#65E6C1" stroke-width="2"/>
+  <rect x="412" y="82" width="154" height="47" rx="4" stroke="#A98BFA" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M386 69H404M393 62V79M573 69H590M583 62V79M386 142H404M393 135V152M573 142H590M583 135V152" stroke="#65E6C1" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="470" cy="105" r="17" fill="#65E6C1" fill-opacity=".15"/>
+  <path d="M462 106L468 112L480 97" stroke="#65E6C1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="607" y="88" fill="#AEBBD2" font-family="Arial,sans-serif" font-size="9">INFERENCE</text>
+  <path d="M607 99H649M607 108H640M607 117H646" stroke="#A98BFA" stroke-width="3" stroke-linecap="round"/>
+</svg>

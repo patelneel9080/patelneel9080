@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="170" viewBox="0 0 1100 170" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1100" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11182A"/>
+      <stop offset=".58" stop-color="#19213B"/>
+      <stop offset="1" stop-color="#261A40"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#65E6C1"/>
+      <stop offset="1" stop-color="#A98BFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="170" rx="18" fill="url(#bg)"/>
+  <path d="M0 135C202 103 302 173 510 135C706 100 852 129 1100 74V170H0V135Z" fill="#A98BFA" fill-opacity=".06"/>
+  <text x="38" y="48" fill="#65E6C1" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2.5">FROM CURIOSITY TO CREATION</text>
+  <text x="38" y="91" fill="#F4F7FF" font-family="Arial,sans-serif" font-size="28" font-weight="700">Good ideas deserve to be built.</text>
+  <text x="38" y="121" fill="#AEBBD2" font-family="Arial,sans-serif" font-size="14">Explore a project, share a thought, or say hello.</text>
+  <g transform="translate(690 52)">
+    <rect width="94" height="54" rx="13" fill="#65E6C1" fill-opacity=".11" stroke="#65E6C1" stroke-opacity=".42"/>
+    <path d="M20 17H74M20 27H60M20 37H68" stroke="#65E6C1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M101 27H142" stroke="url(#line)" stroke-width="2"/>
+    <path d="M136 21L143 27L136 33" stroke="#A98BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="151" width="94" height="54" rx="13" fill="#A98BFA" fill-opacity=".12" stroke="#A98BFA" stroke-opacity=".48"/>
+    <path d="M171 36L182 25L191 31L207 15L224 24" stroke="#C4B2FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="224" cy="24" r="4" fill="#65E6C1"/>
+    <path d="M252 27H293" stroke="url(#line)" stroke-width="2"/>
+    <path d="M287 21L294 27L287 33" stroke="#65E6C1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="302" width="70" height="54" rx="13" fill="#65E6C1" fill-opacity=".11" stroke="#65E6C1" stroke-opacity=".42"/>
+    <path d="M322 17H352V35H339L331 42V35H322V17Z" stroke="#8DE3C9" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="331" cy="26" r="1.5" fill="#8DE3C9"/>
+    <circle cx="337" cy="26" r="1.5" fill="#8DE3C9"/>
+    <circle cx="343" cy="26" r="1.5" fill="#8DE3C9"/>
+  </g>
+  <text x="1060" y="148" fill="#8190AA" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" text-anchor="end">IDEA → BUILD → SHARE</text>
+</svg>

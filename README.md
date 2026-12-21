@@ -101,6 +101,7 @@ Projects are where I connect ideas to practice. Here are a few different parts o
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="./assets/datapilot-cover.svg" width="100%" alt="DataPilot AI dashboard visualization"/>
       <h3><a href="https://github.com/patelneel9080/DataPilot-AI">01 / DataPilot AI ↗</a></h3>
       <p><strong>From raw datasets to meaningful insights.</strong></p>
       <p>A no-code data analysis app for uploading a dataset, checking its quality, exploring it with interactive visualizations, trying classification or regression models, and exporting a report.</p>
@@ -108,6 +109,7 @@ Projects are where I connect ideas to practice. Here are a few different parts o
       <a href="https://datapilotai-neelpatel.streamlit.app/">Live app ↗</a>
     </td>
     <td width="50%" valign="top">
+      <img src="./assets/vision-cover.svg" width="100%" alt="Computer vision image classification artwork"/>
       <h3><a href="https://github.com/patelneel9080/Image-Classification">02 / CIFAR-10 Vision Lab ↗</a></h3>
       <p><strong>Exploring image classification through deep learning.</strong></p>
       <p>A computer vision project built around the CIFAR-10 dataset, with model experimentation and a web interface for trying image inference.</p>
@@ -117,12 +119,14 @@ Projects are where I connect ideas to practice. Here are a few different parts o
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="./assets/vision-cover.svg" width="100%" alt="Computer vision detection artwork"/>
       <h3><a href="https://github.com/patelneel9080/VisionFusion-AI">03 / VisionFusion-AI ↗</a></h3>
       <p><strong>Several vision capabilities, brought together.</strong></p>
       <p>An integrated computer vision project combining image processing, YuNet face detection, and YOLOv8 object detection.</p>
       <sub>PYTHON · OPENCV · YUNET · YOLOV8</sub>
     </td>
     <td width="50%" valign="top">
+      <img src="./assets/churn-cover.svg" width="100%" alt="Customer churn analytics chart"/>
       <h3><a href="https://github.com/patelneel9080/Customer_Churn_Prediction">04 / Customer Churn Prediction ↗</a></h3>
       <p><strong>Understanding customer behavior with predictive analytics.</strong></p>
       <p>A churn analysis project exploring model comparisons, class imbalance, and business-oriented interpretation of results.</p>
@@ -131,12 +135,14 @@ Projects are where I connect ideas to practice. Here are a few different parts o
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="./assets/privatechat-cover.svg" width="100%" alt="PrivateChat messaging interface illustration"/>
       <h3><a href="https://github.com/patelneel9080/private_chat">05 / PrivateChat ↗</a></h3>
       <p><strong>Real-time messaging with privacy in mind.</strong></p>
       <p>A React and Firebase messaging app exploring live communication and ephemeral interactions.</p>
       <sub>REACT · FIREBASE · JAVASCRIPT</sub>
     </td>
     <td width="50%" valign="top">
+      <img src="./assets/powerbi-cover.svg" width="100%" alt="Power BI sales dashboard illustration"/>
       <h3><a href="https://github.com/patelneel9080/PowerBi-Final-Project">06 / Sales &amp; Customer Analytics ↗</a></h3>
       <p><strong>Turning business data into visual insights.</strong></p>
       <p>An interactive Power BI dashboard exploring sales, customers, regions, and business segments.</p>
@@ -192,15 +198,13 @@ Right now, I'm especially interested in:
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=patelneel9080&show_icons=true&hide_border=true&bg_color=0B1020&title_color=65E6C1&icon_color=A98BFA&text_color=D6DDF0" alt="Neel's GitHub statistics"/>
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patelneel9080&layout=compact&hide_border=true&bg_color=0B1020&title_color=65E6C1&text_color=D6DDF0" alt="Most used languages"/>
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=patelneel9080&bg_color=0B1020&color=D6DDF0&line=65E6C1&point=A98BFA&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
-
 </div>
 
 ## Let's make something useful
 
 I'm always glad to meet people who enjoy building, sharing ideas, and learning along the way. If something here interests you, take a look at the projects or reach out.
+
+<img src="./assets/closing-design.svg" width="100%" alt="Good ideas deserve to be built: idea, build, share"/>
 
 <div align="center">
 
