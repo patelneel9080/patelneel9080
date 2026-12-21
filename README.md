@@ -1,62 +1,102 @@
 <div align="center">
 
-# Neel Patel
+<img src="./assets/profile-banner.svg" width="100%" alt="Neel Patel — developer and creator building apps and data tools"/>
 
-### Flutter Developer · IT Student · AI/ML & Data Analytics Enthusiast
+<br/>
 
-Building useful applications and exploring how data can make them smarter.
+### I build things that make ideas useful.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat-square&logo=google-chrome&logoColor=white)](https://patelneel9080.github.io/My_Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neelwork/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ft.neelpatel/)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/patelneel9080)
+Mobile apps, data tools, and experiments in machine learning.
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-6E56CF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://patelneel9080.github.io/My_Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neelwork/)
+[![GitHub](https://img.shields.io/badge/PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patelneel9080?tab=repositories)
 
 </div>
 
----
+<br/>
 
 ## About
 
-I'm a **BSc in Information Technology graduate** and am currently pursuing a **Master's degree**. I enjoy turning ideas into practical digital experiences. My interests span cross-platform app development, data analytics, and AI/ML.
+I'm **Neel Patel**, an Information Technology graduate pursuing a Master's degree. I like moving from a rough idea to a working product—designing the experience, building the pieces, and improving it with every iteration.
 
-- Developing mobile applications with **Flutter and Dart**
-- Exploring **Python, data analytics, and AI/ML**
-- Interested in clean UI, useful insights, and accessible experiences
-- Always learning and building through hands-on projects
+<table>
+  <tr>
+    <td width="33%" align="center"><strong>01 / BUILD</strong><br/><sub>Flutter apps &amp; useful interfaces</sub></td>
+    <td width="33%" align="center"><strong>02 / EXPLORE</strong><br/><sub>Data analytics &amp; machine learning</sub></td>
+    <td width="33%" align="center"><strong>03 / REFINE</strong><br/><sub>Learning through real projects</sub></td>
+  </tr>
+</table>
 
-## Technologies
+## The toolkit
 
-**App development**  
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+<p>
+  <strong>APP DEVELOPMENT</strong><br/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" alt="Flutter, Dart, and Firebase"/>
+</p>
 
-**Data & programming**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+<p>
+  <strong>DATA &amp; MACHINE LEARNING</strong><br/>
+  <img src="https://skillicons.dev/icons?i=python,pandas,sklearn,mysql&theme=dark" alt="Python, Pandas, scikit-learn, and MySQL"/>
+  <br/>
+  <img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/EXCEL-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
+  <img src="https://img.shields.io/badge/JUPYTER-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+</p>
 
-**Design & tools**  
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+<p>
+  <strong>DESIGN &amp; WORKFLOW</strong><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Git, GitHub, VS Code, and Figma"/>
+</p>
 
-## GitHub
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/patelneel9080/DataPilot-AI"><strong>DATAPILOT AI ↗</strong></a><br/><br/>
+      A no-code data workspace for dataset profiling, quality checks, visual exploration, ML experiments, and reporting.<br/><br/>
+      <sub>PYTHON · STREAMLIT · PANDAS · SCIKIT-LEARN</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/patelneel9080/Risk_Alert_Classifier"><strong>RISK ALERT CLASSIFIER ↗</strong></a><br/><br/>
+      An end-to-end classification project exploring customer risk, imbalanced data, model comparisons, and evaluation.<br/><br/>
+      <sub>PYTHON · PANDAS · SCIKIT-LEARN · JUPYTER</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/patelneel9080/My_Portfolio"><strong>PERSONAL PORTFOLIO ↗</strong></a><br/><br/>
+      A responsive portfolio bringing my projects and work in app development and analytics together.<br/><br/>
+      <sub>NEXT.JS · TYPESCRIPT · TAILWIND CSS</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>IN PROGRESS</strong><br/><br/>
+      Exploring better mobile experiences and turning data workflows into tools people can use.<br/><br/>
+      <sub>BUILD SMALL · LEARN DEEPLY · IMPROVE OFTEN</sub>
+    </td>
+  </tr>
+</table>
+
+## Open source, in numbers
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=patelneel9080&show_icons=true&theme=default&hide_border=true" alt="Neel's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patelneel9080&layout=compact&theme=default&hide_border=true" alt="Most used languages" />
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=patelneel9080&show_icons=true&hide_border=true&bg_color=0B1020&title_color=65E6C1&icon_color=A98BFA&text_color=D6DDF0" alt="Neel's GitHub statistics"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patelneel9080&layout=compact&hide_border=true&bg_color=0B1020&title_color=65E6C1&text_color=D6DDF0" alt="Most used languages"/>
+
 </div>
 
----
+<br/>
 
 <div align="center">
 
-Thanks for stopping by. Feel free to explore my repositories or connect with me.
+**Have a good idea? Let's make it real.**
+
+[Portfolio](https://patelneel9080.github.io/My_Portfolio/) · [LinkedIn](https://www.linkedin.com/in/neelwork/) · [Instagram](https://www.instagram.com/ft.neelpatel/)
+
+<sub>Designed with intent. Built one step at a time.</sub>
 
 </div>

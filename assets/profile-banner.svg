@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset=".58" stop-color="#111A32"/>
+      <stop offset="1" stop-color="#20143B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#65E6C1"/>
+      <stop offset="1" stop-color="#A98BFA"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="680" y1="110" x2="1090" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18243D"/>
+      <stop offset="1" stop-color="#15142A"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#90A4C7" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="blur" x="735" y="-110" width="650" height="650" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="58"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="440" rx="26" fill="url(#background)"/>
+  <rect width="1200" height="440" rx="26" fill="url(#grid)"/>
+  <circle cx="1070" cy="94" r="165" fill="#7957D5" fill-opacity=".4" filter="url(#blur)"/>
+  <circle cx="1105" cy="365" r="104" fill="#41C9A6" fill-opacity=".18" filter="url(#blur)"/>
+  <path d="M0 371C166 338 273 405 440 371C583 342 635 303 760 329" stroke="url(#accent)" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M0 390C173 358 274 425 453 391C595 365 656 326 769 350" stroke="url(#accent)" stroke-opacity=".12" stroke-width="2"/>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="76" y="68" width="8" height="8" rx="4" fill="#65E6C1"/>
+    <text x="96" y="77" fill="#AEBBD2" font-size="13" font-weight="600" letter-spacing="3">DEVELOPER / CREATOR</text>
+    <text x="72" y="164" fill="#F6F7FB" font-size="66" font-weight="750" letter-spacing="-2">NEEL PATEL</text>
+    <rect x="76" y="190" width="48" height="4" rx="2" fill="url(#accent)"/>
+    <text x="76" y="232" fill="#D6DDF0" font-size="23" font-weight="500">Thoughtful software. Useful ideas.</text>
+    <text x="76" y="266" fill="#9AA9C5" font-size="17">Flutter apps · Data tools · Machine learning</text>
+
+    <g transform="translate(76 316)">
+      <rect width="139" height="34" rx="17" fill="#65E6C1" fill-opacity=".1" stroke="#65E6C1" stroke-opacity=".35"/>
+      <circle cx="18" cy="17" r="4" fill="#65E6C1"/>
+      <text x="31" y="22" fill="#DDFBF2" font-size="12" font-weight="600" letter-spacing="1">BUILD</text>
+      <rect x="151" width="139" height="34" rx="17" fill="#A98BFA" fill-opacity=".1" stroke="#A98BFA" stroke-opacity=".4"/>
+      <circle cx="169" cy="17" r="4" fill="#A98BFA"/>
+      <text x="182" y="22" fill="#EEE7FF" font-size="12" font-weight="600" letter-spacing="1">ANALYZE</text>
+      <rect x="302" width="139" height="34" rx="17" fill="#65E6C1" fill-opacity=".1" stroke="#65E6C1" stroke-opacity=".35"/>
+      <circle cx="320" cy="17" r="4" fill="#65E6C1"/>
+      <text x="333" y="22" fill="#DDFBF2" font-size="12" font-weight="600" letter-spacing="1">IMPROVE</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="657" y="74" width="468" height="292" rx="18" fill="#070B15" fill-opacity=".32"/>
+    <rect x="669" y="86" width="444" height="268" rx="15" fill="url(#panel)" stroke="#9AA9C5" stroke-opacity=".2"/>
+    <path d="M684 86H1098A15 15 0 0 1 1113 101V124H669V101A15 15 0 0 1 684 86Z" fill="#FFFFFF" fill-opacity=".035"/>
+    <circle cx="693" cy="105" r="4" fill="#FA7185"/>
+    <circle cx="708" cy="105" r="4" fill="#F7C66A"/>
+    <circle cx="723" cy="105" r="4" fill="#65E6C1"/>
+    <text x="891" y="109" fill="#8090AE" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" text-anchor="middle">neel.py</text>
+    <text x="695" y="157" fill="#8291AD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">01</text>
+    <text x="727" y="157" fill="#C5A8FF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">class</text>
+    <text x="774" y="157" fill="#DDE6F4" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">Builder:</text>
+    <text x="695" y="190" fill="#8291AD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">02</text>
+    <text x="727" y="190" fill="#AEBBD2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">focus =</text>
+    <text x="796" y="190" fill="#8DE3C9" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">["apps", "data", "ideas"]</text>
+    <text x="695" y="223" fill="#8291AD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">03</text>
+    <text x="727" y="223" fill="#C5A8FF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">def</text>
+    <text x="763" y="223" fill="#F0CF82" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">make_it_useful</text>
+    <text x="894" y="223" fill="#DDE6F4" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">(idea):</text>
+    <text x="695" y="256" fill="#8291AD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">04</text>
+    <text x="759" y="256" fill="#AEBBD2" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">learn</text>
+    <text x="802" y="256" fill="#DDE6F4" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">→ build → refine</text>
+    <text x="695" y="289" fill="#8291AD" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13">05</text>
+    <text x="727" y="289" fill="#C5A8FF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">return</text>
+    <text x="785" y="289" fill="#8DE3C9" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">something_people_use</text>
+    <rect x="695" y="316" width="132" height="19" rx="9.5" fill="#65E6C1" fill-opacity=".1"/>
+    <circle cx="708" cy="325.5" r="3" fill="#65E6C1"/>
+    <text x="718" y="329" fill="#A7EBD7" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10">learning in public</text>
+    <path d="M1087 320V335" stroke="#A98BFA" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <text x="1107" y="408" fill="#8190AA" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" text-anchor="end">01 — BUILD WITH INTENT</text>
+</svg>
