@@ -10,7 +10,7 @@ Mobile apps, data tools, and experiments in machine learning.
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-6E56CF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://patelneel9080.github.io/My_Portfolio/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-6E56CF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://patelneel9080.github.io/Portfolio-n1/))
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neelwork/)
 [![GitHub](https://img.shields.io/badge/PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patelneel9080?tab=repositories)
 
